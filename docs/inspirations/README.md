@@ -33,6 +33,8 @@ Les notes sont écrites avec nos propres mots : une synthèse n'est pas une copi
 | [Anthropic — kits d'ingénierie](anthropic-engineering-kits.md) (4 dépôts) | 2026-11-11 | Apache-2.0, MIT | Idée |
 | [Anthropic — outillage](anthropic-tooling.md) (6 dépôts) | 2026-11-11 | MIT, Apache-2.0 ; un dépôt sans licence | Idée |
 | [Anthropic — cookbooks, démos et tutoriels](anthropic-cookbooks-demos.md) (6 dépôts) | 2026-11-11 | MIT, Apache-2.0, CC BY 4.0 ; deux dépôts sans licence | Idée |
+| [AI Fluency — cadre des 4D et cours](ai-fluency.md) | 2026-11-15 | CC BY-NC-SA 4.0 | Idée |
+| [Anthropic — Unhobbling agent harnesses](anthropic-unhobbling-harnesses.md) | 2026-12-09 | Aucune licence indiquée | Idée |
 
 > Les notes « Anthropic — … » couvrent les dépôts publics du compte [github.com/anthropics](https://github.com/anthropics) qui touchent au développement avec Claude Code. Les SDK, les forks de projets tiers, les dépôts de recherche et les plugins métier (finance, droit, santé, commerce) ont été écartés.
 
